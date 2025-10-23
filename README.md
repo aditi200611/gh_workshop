@@ -1,2 +1,2 @@
 # gh_workshop
-Author-Aditi
+Author-Aditi Naik
